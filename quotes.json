@@ -1,0 +1,4536 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-22",
+  "total": 535,
+  "extraPackUrls": [],
+  "quotes": [
+    {
+      "id": "q0001",
+      "text": "Kỷ luật là cây cầu nối giữa mục tiêu và thành tựu.",
+      "author": "Jim Rohn",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0002",
+      "text": "Nỗi đau của kỷ luật nhẹ hơn gấp trăm lần nỗi đau của sự hối tiếc.",
+      "author": "Jim Rohn",
+      "tags": [
+        "lastcall",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0003",
+      "text": "Thành công chẳng có gì huyền bí, chỉ là áp dụng đều đặn những kỷ luật cơ bản mỗi ngày.",
+      "author": "Jim Rohn",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0004",
+      "text": "Đừng ước mọi thứ dễ dàng hơn, hãy ước mình giỏi giang hơn.",
+      "author": "Jim Rohn",
+      "tags": [
+        "general",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0005",
+      "text": "Bạn không vươn tới tầm mục tiêu — bạn rơi xuống tầm hệ thống thói quen hàng ngày của mình.",
+      "author": "James Clear",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0006",
+      "text": "Mỗi hành động hôm nay là một lá phiếu cho con người bạn muốn trở thành.",
+      "author": "James Clear",
+      "tags": [
+        "evening",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0007",
+      "text": "Tốt hơn 1% mỗi ngày, sau một năm bạn sẽ tiến bộ gấp 37 lần.",
+      "author": "James Clear",
+      "tags": [
+        "morning",
+        "general"
+      ]
+    },
+    {
+      "id": "q0008",
+      "text": "Đừng bao giờ bỏ lỡ hai ngày liên tiếp — mất một ngày là tai nạn, mất hai ngày là bắt đầu thói quen xấu.",
+      "author": "James Clear",
+      "tags": [
+        "lastcall",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0009",
+      "text": "Thói quen là lãi kép của sự tự phát triển bản thân.",
+      "author": "James Clear",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0010",
+      "text": "Người chuyên nghiệp bám sát lịch trình; người nghiệp dư đợi có cảm hứng mới làm.",
+      "author": "James Clear",
+      "tags": [
+        "nudge",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0011",
+      "text": "Không phải vì khó mà ta không dám làm; chính vì ta không dám làm nên nó mới khó.",
+      "author": "Seneca",
+      "tags": [
+        "nudge",
+        "general"
+      ]
+    },
+    {
+      "id": "q0012",
+      "text": "Không phải chúng ta có quá ít thời gian, mà là chúng ta lãng phí quá nhiều thời gian.",
+      "author": "Seneca",
+      "tags": [
+        "nudge",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0013",
+      "text": "Trong khi ta còn chần chừ thì cuộc đời đã lặng lẽ trôi qua.",
+      "author": "Seneca",
+      "tags": [
+        "nudge",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0014",
+      "text": "May mắn là nơi sự chuẩn bị kỹ lưỡng gặp gỡ cơ hội.",
+      "author": "Seneca",
+      "tags": [
+        "morning",
+        "general"
+      ]
+    },
+    {
+      "id": "q0015",
+      "text": "Người không biết mình muốn đến bến nào thì ngọn gió nào cũng là gió ngược.",
+      "author": "Seneca",
+      "tags": [
+        "morning",
+        "general"
+      ]
+    },
+    {
+      "id": "q0016",
+      "text": "Khó khăn rèn luyện tâm trí cũng giống như lao động rèn luyện cơ bắp.",
+      "author": "Seneca",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0017",
+      "text": "Bạn có quyền kiểm soát tâm trí mình — không phải những biến cố bên ngoài.",
+      "author": "Marcus Aurelius",
+      "tags": [
+        "morning",
+        "general"
+      ]
+    },
+    {
+      "id": "q0018",
+      "text": "Trở ngại trên con đường lại chính là con đường.",
+      "author": "Marcus Aurelius",
+      "tags": [
+        "general",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0019",
+      "text": "Đừng phí thời gian tranh luận xem một người giỏi nên như thế nào — hãy trở thành người đó.",
+      "author": "Marcus Aurelius",
+      "tags": [
+        "nudge",
+        "general"
+      ]
+    },
+    {
+      "id": "q0020",
+      "text": "Sáng thức dậy nếu thấy lười, hãy tự nhắc: mình sinh ra để làm việc của con người, không phải để cuộn tròn dưới chăn.",
+      "author": "Marcus Aurelius",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0021",
+      "text": "Tập trung toàn bộ tâm trí vào việc ngay trước mắt như thể đó là việc cuối cùng trong ngày.",
+      "author": "Marcus Aurelius",
+      "tags": [
+        "nudge",
+        "general"
+      ]
+    },
+    {
+      "id": "q0022",
+      "text": "Trước tiên hãy nói với chính mình bạn muốn trở thành ai; rồi làm đúng những việc cần làm.",
+      "author": "Epictetus",
+      "tags": [
+        "morning",
+        "general"
+      ]
+    },
+    {
+      "id": "q0023",
+      "text": "Bạn còn định trì hoãn việc đòi hỏi điều tốt nhất ở chính mình đến bao giờ nữa?",
+      "author": "Epictetus",
+      "tags": [
+        "nudge",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0024",
+      "text": "Không điều vĩ đại nào được tạo nên chỉ sau một đêm.",
+      "author": "Epictetus",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0025",
+      "text": "Chỉ người có kỷ luật mới thực sự tự do.",
+      "author": "Epictetus",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0026",
+      "text": "Sự xuất sắc không phải một hành động đơn lẻ, mà là một thói quen lặp lại mỗi ngày.",
+      "author": "Will Durant",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0027",
+      "text": "Gốc rễ của việc học thì đắng, nhưng trái ngọt của nó lại vô cùng xứng đáng.",
+      "author": "Aristotle",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0028",
+      "text": "Thắng chính mình là chiến thắng đầu tiên và vĩ đại nhất.",
+      "author": "Plato",
+      "tags": [
+        "evening",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0029",
+      "text": "Bí quyết của sự thay đổi là dồn toàn bộ năng lượng vào việc xây cái mới, không phải chống chọi cái cũ.",
+      "author": "Socrates",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0030",
+      "text": "Đi chậm cũng không sao, miễn là bạn không dừng lại.",
+      "author": "Khổng Tử",
+      "tags": [
+        "lastcall",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0031",
+      "text": "Học mà không suy nghĩ thì uổng công; suy nghĩ mà không học thì hiểm nguy.",
+      "author": "Khổng Tử",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0032",
+      "text": "Người dời được núi lớn bắt đầu từ việc nhặt từng hòn đá nhỏ.",
+      "author": "Khổng Tử",
+      "tags": [
+        "nudge",
+        "general"
+      ]
+    },
+    {
+      "id": "q0033",
+      "text": "Hành trình vạn dặm bắt đầu từ một bước chân đầu tiên.",
+      "author": "Lão Tử",
+      "tags": [
+        "morning",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0034",
+      "text": "Người thắng người khác là có sức mạnh; người thắng chính mình mới thực sự kiên cường.",
+      "author": "Lão Tử",
+      "tags": [
+        "evening",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0035",
+      "text": "Biết người biết ta, trăm trận không nguy — rà đúng lỗ hổng là nắm chắc điểm số.",
+      "author": "Tôn Tử",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0036",
+      "text": "Chiến thắng được quyết định từ trước khi bước vào trận đánh.",
+      "author": "Tôn Tử",
+      "tags": [
+        "morning",
+        "general"
+      ]
+    },
+    {
+      "id": "q0037",
+      "text": "Đừng để đến ngày mai việc bạn có thể làm hôm nay.",
+      "author": "Benjamin Franklin",
+      "tags": [
+        "nudge",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0038",
+      "text": "Không chuẩn bị chính là đang chuẩn bị cho sự thất bại.",
+      "author": "Benjamin Franklin",
+      "tags": [
+        "morning",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0039",
+      "text": "Đầu tư vào tri thức luôn mang lại mức lãi suất cao nhất.",
+      "author": "Benjamin Franklin",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0040",
+      "text": "Năng lượng và sự bền bỉ chinh phục được mọi thứ.",
+      "author": "Benjamin Franklin",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0041",
+      "text": "Thiên tài là 1% cảm hứng và 99% mồ hôi công sức.",
+      "author": "Thomas Edison",
+      "tags": [
+        "general",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0042",
+      "text": "Điểm yếu lớn nhất của con người là bỏ cuộc quá sớm; cách chắc chắn nhất để thành công là thử thêm một lần nữa.",
+      "author": "Thomas Edison",
+      "tags": [
+        "evening",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0043",
+      "text": "Tôi không thất bại, tôi chỉ vừa tìm ra thêm những cách chưa đúng để tránh lặp lại.",
+      "author": "Thomas Edison",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0044",
+      "text": "Cơ hội thường bị bỏ lỡ vì nó mặc bộ đồ lao động và trông giống hệt một công việc vất vả.",
+      "author": "Thomas Edison",
+      "tags": [
+        "nudge",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0045",
+      "text": "Không phải tôi quá thông minh, chỉ là tôi kiên trì ở lại với bài toán lâu hơn người khác.",
+      "author": "Albert Einstein",
+      "tags": [
+        "general",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0046",
+      "text": "Sự điên rồ là làm lặp lại cùng một cách cũ nhưng lại mong chờ kết quả khác.",
+      "author": "Albert Einstein",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0047",
+      "text": "Một khi bạn ngừng học hỏi, bạn bắt đầu tụt lại phía sau.",
+      "author": "Albert Einstein",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0048",
+      "text": "Nếu tôi nhìn xa hơn người khác, đó là vì tôi đứng trên vai những người khổng lồ và kiên trì nghiên cứu.",
+      "author": "Isaac Newton",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0049",
+      "text": "Trong cuộc sống không có gì đáng sợ, chỉ có những điều cần được hiểu thấu đáo hơn.",
+      "author": "Marie Curie",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0050",
+      "text": "Chúng ta phải có sự bền bỉ và trên hết là niềm tin vào chính mình.",
+      "author": "Marie Curie",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0051",
+      "text": "Sắt để lâu sẽ gỉ, nước đọng mãi sẽ tù; trí óc không rèn luyện cũng dần cùn đi.",
+      "author": "Leonardo da Vinci",
+      "tags": [
+        "morning",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0052",
+      "text": "Học tập không bao giờ làm cạn kiệt tâm trí.",
+      "author": "Leonardo da Vinci",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0053",
+      "text": "Nếu cho tôi 6 giờ để chặt một cái cây, tôi sẽ dành 4 giờ đầu để mài thật sắc lưỡi rìu.",
+      "author": "Abraham Lincoln",
+      "tags": [
+        "morning",
+        "general"
+      ]
+    },
+    {
+      "id": "q0054",
+      "text": "Cách tốt nhất để dự đoán tương lai là tự tay tạo ra nó ngay hôm nay.",
+      "author": "Abraham Lincoln",
+      "tags": [
+        "morning",
+        "general"
+      ]
+    },
+    {
+      "id": "q0055",
+      "text": "Thành công không phải đích cuối, thất bại không phải dấu chấm hết; lòng can đảm đi tiếp mới là điều quan trọng.",
+      "author": "Winston Churchill",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0056",
+      "text": "Mọi việc luôn có vẻ bất khả thi cho đến khi bạn thực sự làm xong nó.",
+      "author": "Nelson Mandela",
+      "tags": [
+        "nudge",
+        "general"
+      ]
+    },
+    {
+      "id": "q0057",
+      "text": "Tôi không bao giờ thua: hoặc tôi thắng, hoặc tôi học được một bài học.",
+      "author": "Nelson Mandela",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0058",
+      "text": "Tôi không sợ người luyện 10.000 cú đá một lần, tôi chỉ sợ người luyện một cú đá 10.000 lần.",
+      "author": "Lý Tiểu Long",
+      "tags": [
+        "general",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0059",
+      "text": "Biết thôi chưa đủ, phải áp dụng; muốn thôi chưa đủ, phải hành động.",
+      "author": "Lý Tiểu Long",
+      "tags": [
+        "nudge",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0060",
+      "text": "Đừng cầu xin một cuộc đời dễ dàng, hãy rèn sức mạnh để chịu đựng những thử thách khó.",
+      "author": "Lý Tiểu Long",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0061",
+      "text": "Nếu bạn sợ thất bại, rất có thể bạn sẽ thất bại.",
+      "author": "Kobe Bryant",
+      "tags": [
+        "general",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0062",
+      "text": "Những khoảnh khắc bạn thức khuya học bài, những buổi sáng dậy sớm khi người khác còn ngủ — đó chính là giấc mơ đang thành hình.",
+      "author": "Kobe Bryant",
+      "tags": [
+        "morning",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0063",
+      "text": "Nghỉ ngơi khi xong việc, đừng nghỉ ngơi khi mới đi được nửa đường.",
+      "author": "Kobe Bryant",
+      "tags": [
+        "evening",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0064",
+      "text": "Một số người muốn điều đó xảy ra, một số người ước nó xảy ra, còn những người khác bắt tay làm cho nó xảy ra.",
+      "author": "Michael Jordan",
+      "tags": [
+        "nudge",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0065",
+      "text": "Tôi chấp nhận thất bại, ai cũng từng vấp ngã; nhưng tôi không thể chấp nhận việc không dám cố gắng.",
+      "author": "Michael Jordan",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0066",
+      "text": "Tài năng thắng một trận đấu, nhưng kỷ luật và sự tập trung giành cả chức vô địch.",
+      "author": "Michael Jordan",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0067",
+      "text": "Kỷ luật tạo nên tự do.",
+      "author": "Jocko Willink",
+      "tags": [
+        "morning",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0068",
+      "text": "Đừng đợi động lực gõ cửa — động lực hay thất thường, chỉ có kỷ luật mới đáng tin cậy.",
+      "author": "Jocko Willink",
+      "tags": [
+        "nudge",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0069",
+      "text": "Khi đầu óc bảo bạn đã mệt, thực ra bạn mới chỉ dùng khoảng 40% khả năng của mình.",
+      "author": "David Goggins",
+      "tags": [
+        "lastcall",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0070",
+      "text": "Không ai đến cứu điểm số thay bạn — chính bạn là người phải ngồi vào bàn học.",
+      "author": "David Goggins",
+      "tags": [
+        "nudge",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0071",
+      "text": "Sự tập trung sâu 60 phút giá trị hơn hàng giờ vừa học vừa liếc điện thoại.",
+      "author": "Cal Newport",
+      "tags": [
+        "nudge",
+        "general"
+      ]
+    },
+    {
+      "id": "q0072",
+      "text": "Khả năng tập trung không gián đoạn đang trở thành lợi thế cạnh tranh hiếm nhất thời đại này.",
+      "author": "Cal Newport",
+      "tags": [
+        "morning",
+        "general"
+      ]
+    },
+    {
+      "id": "q0073",
+      "text": "Hãy học cách nói không với những xao nhãng vụn vặt để nói có với mục tiêu lớn.",
+      "author": "Cal Newport",
+      "tags": [
+        "nudge",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0074",
+      "text": "Bắt đầu ngay lúc chưa có hứng — sự tập trung sẽ tự đến sau 5 phút cầm bút.",
+      "author": "Naval Ravikant",
+      "tags": [
+        "nudge",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0075",
+      "text": "Sự kiên nhẫn với kết quả, nhưng phải khẩn trương trong hành động.",
+      "author": "Naval Ravikant",
+      "tags": [
+        "morning",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0076",
+      "text": "Cách bạn làm một việc nhỏ phản ánh cách bạn làm mọi việc lớn.",
+      "author": "Miyamoto Musashi",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0077",
+      "text": "Hôm nay phải giỏi hơn chính mình của ngày hôm qua.",
+      "author": "Miyamoto Musashi",
+      "tags": [
+        "morning",
+        "general"
+      ]
+    },
+    {
+      "id": "q0078",
+      "text": "Đừng làm điều gì vô ích; mỗi phút đều phải phục vụ cho mục tiêu trước mắt.",
+      "author": "Miyamoto Musashi",
+      "tags": [
+        "nudge",
+        "general"
+      ]
+    },
+    {
+      "id": "q0079",
+      "text": "Tôi không phải sản phẩm của hoàn cảnh, tôi là sản phẩm của những quyết định của chính mình.",
+      "author": "Stephen Covey",
+      "tags": [
+        "morning",
+        "general"
+      ]
+    },
+    {
+      "id": "q0080",
+      "text": "Hãy ưu tiên điều quan trọng nhất trước khi những việc vụn vặt chiếm hết ngày của bạn.",
+      "author": "Stephen Covey",
+      "tags": [
+        "morning",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0081",
+      "text": "Kỷ luật tự giác là khả năng tự bắt mình làm điều cần làm vào đúng lúc cần làm, dù có thích hay không.",
+      "author": "Elbert Hubbard",
+      "tags": [
+        "nudge",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0082",
+      "text": "Thành công là tổng hợp của những nỗ lực nhỏ lặp đi lặp lại hết ngày này qua ngày khác.",
+      "author": "Robert Collier",
+      "tags": [
+        "evening",
+        "general"
+      ]
+    },
+    {
+      "id": "q0083",
+      "text": "Động lực giúp bạn bắt đầu, nhưng thói quen mới là thứ đưa bạn về đích.",
+      "author": "Jim Ryun",
+      "tags": [
+        "evening",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0084",
+      "text": "Nếu không thể giải thích một kiến thức thật đơn giản, nghĩa là bạn chưa hiểu nó đủ sâu.",
+      "author": "Richard Feynman",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0085",
+      "text": "Nguyên tắc đầu tiên của việc học là không được tự lừa dối bản thân — và bản thân mình lại là người dễ bị lừa nhất.",
+      "author": "Richard Feynman",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0086",
+      "text": "Hãy học điên cuồng những gì bạn còn yếu, đừng chỉ ôn đi ôn lại phần bạn đã giỏi.",
+      "author": "Richard Feynman",
+      "tags": [
+        "nudge",
+        "general"
+      ]
+    },
+    {
+      "id": "q0087",
+      "text": "Đam mê và sự bền bỉ cho mục tiêu dài hạn quan trọng hơn trí thông minh bẩm sinh.",
+      "author": "Angela Duckworth",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0088",
+      "text": "Nỗ lực nhân đôi giá trị: biến tài năng thành kỹ năng, và biến kỹ năng thành thành tựu.",
+      "author": "Angela Duckworth",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0089",
+      "text": "Chưa làm được không có nghĩa là không làm được — chỉ là bạn chưa đủ số lần rèn luyện.",
+      "author": "Carol Dweck",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0090",
+      "text": "Sai lầm là dữ liệu quý giá nhất để bộ não nâng cấp đường dẫn thần kinh.",
+      "author": "Carol Dweck",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0091",
+      "text": "Thời gian của bạn có hạn, đừng lãng phí nó bằng cách sống hời hợt.",
+      "author": "Steve Jobs",
+      "tags": [
+        "nudge",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0092",
+      "text": "Tập trung nghĩa là biết nói không với hàng trăm thứ hấp dẫn nhưng không phục vụ mục tiêu chính.",
+      "author": "Steve Jobs",
+      "tags": [
+        "nudge",
+        "general"
+      ]
+    },
+    {
+      "id": "q0093",
+      "text": "Người giỏi nhất không ngừng đọc và suy ngẫm mỗi ngày; kiến thức tích tụ như lãi kép.",
+      "author": "Warren Buffett",
+      "tags": [
+        "morning",
+        "general"
+      ]
+    },
+    {
+      "id": "q0094",
+      "text": "Sự khác biệt giữa người thành công và người rất thành công là người rất thành công nói không với hầu hết các xao nhãng.",
+      "author": "Warren Buffett",
+      "tags": [
+        "nudge",
+        "general"
+      ]
+    },
+    {
+      "id": "q0095",
+      "text": "Hãy đi ngủ mỗi tối khôn ngoan hơn một chút so với lúc bạn thức dậy buổi sáng.",
+      "author": "Charlie Munger",
+      "tags": [
+        "evening",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0096",
+      "text": "Dành thời gian học hỏi không bao giờ là lỗ vốn.",
+      "author": "Charlie Munger",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0097",
+      "text": "Ăn con ếch khó nhất vào đầu ngày — giải quyết môn nặng nhất trước thì cả ngày sẽ nhẹ tênh.",
+      "author": "Brian Tracy",
+      "tags": [
+        "morning",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0098",
+      "text": "Thói quen tốt khó hình thành nhưng giúp sống dễ dàng; thói quen xấu dễ hình thành nhưng khiến tương lai nặng nề.",
+      "author": "Brian Tracy",
+      "tags": [
+        "evening",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0099",
+      "text": "Sự kiên trì đối với nhân cách cũng giống như carbon đối với thép.",
+      "author": "Napoleon Hill",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0100",
+      "text": "Đừng đợi thời điểm hoàn hảo — ngay bây giờ chính là lúc tốt nhất để bắt đầu.",
+      "author": "Napoleon Hill",
+      "tags": [
+        "nudge",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0101",
+      "text": "Giữa kích thích và phản ứng luôn có một khoảng trống; trong khoảng trống đó là quyền tự chủ của bạn.",
+      "author": "Viktor Frankl",
+      "tags": [
+        "general",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0102",
+      "text": "Người có lý do đủ lớn để cố gắng sẽ chịu đựng được hầu hết mọi khó khăn.",
+      "author": "Friedrich Nietzsche",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0103",
+      "text": "Càng làm nhiều điều khó một cách tự giác, cuộc sống của bạn càng trở nên dễ dàng.",
+      "author": "Theodore Roosevelt",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0104",
+      "text": "Hãy làm những gì bạn có thể, với những gì bạn đang có, ngay tại nơi bạn đang đứng.",
+      "author": "Theodore Roosevelt",
+      "tags": [
+        "nudge",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0105",
+      "text": "Bí quyết để đi xa là bắt đầu bước đi ngay bây giờ.",
+      "author": "Mark Twain",
+      "tags": [
+        "nudge",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0106",
+      "text": "Thói quen là thói quen — không thể ném nó qua cửa sổ, mà phải dắt nó đi xuống từng bậc thang một.",
+      "author": "Mark Twain",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0107",
+      "text": "Không gì có hiệu quả nếu chính bạn không chịu bắt tay vào làm.",
+      "author": "Maya Angelou",
+      "tags": [
+        "nudge",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0108",
+      "text": "Sự tự tin lớn nhất đến từ việc bạn đã thực sự chuẩn bị kỹ lưỡng.",
+      "author": "Arthur Ashe",
+      "tags": [
+        "morning",
+        "general"
+      ]
+    },
+    {
+      "id": "q0109",
+      "text": "Bắt đầu từ nơi bạn đứng, dùng những gì bạn có, làm hết sức mình.",
+      "author": "Arthur Ashe",
+      "tags": [
+        "morning",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0110",
+      "text": "Chúng ta trở thành chính những gì chúng ta lặp đi lặp lại mỗi ngày.",
+      "author": "Ralph Waldo Emerson",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0111",
+      "text": "Điều bạn nhận được khi đạt mục tiêu không quan trọng bằng con người bạn trở thành trong quá trình rèn luyện.",
+      "author": "Henry David Thoreau",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0112",
+      "text": "Bận rộn chưa chắc đã hiệu quả; câu hỏi thật sự là bạn đang bận làm việc gì.",
+      "author": "Henry David Thoreau",
+      "tags": [
+        "nudge",
+        "general"
+      ]
+    },
+    {
+      "id": "q0113",
+      "text": "Không có việc gì khó, chỉ sợ lòng không bền; đào núi và lấp biển, quyết chí ắt làm nên.",
+      "author": "Hồ Chí Minh",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0114",
+      "text": "Học tập là việc suốt đời, càng học càng thấy mình cần rèn luyện thêm.",
+      "author": "Hồ Chí Minh",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0115",
+      "text": "Phi trí bất hưng — không có tri thức thì không thể làm nên việc lớn.",
+      "author": "Lê Quý Đôn",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0116",
+      "text": "Cần cù bù thông minh — chịu khó rèn từng dạng bài mỗi ngày chắc chắn sẽ bứt phá.",
+      "author": "Tục ngữ Việt Nam",
+      "tags": [
+        "general",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0117",
+      "text": "Có công mài sắt, có ngày nên kim.",
+      "author": "Tục ngữ Việt Nam",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0118",
+      "text": "Nước chảy đá mòn — mỗi ngày 15 phút đều đặn mạnh hơn học dồn một đêm.",
+      "author": "Tục ngữ Việt Nam",
+      "tags": [
+        "evening",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0119",
+      "text": "Học thầy không tày học bạn, nhưng tự học kỷ luật mới là nền tảng vững nhất.",
+      "author": "Tục ngữ Việt Nam",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0120",
+      "text": "Đi một ngày đàng học một sàng khôn; ôn một đề chuẩn vỡ ra chục bẫy thi.",
+      "author": "Tục ngữ Việt Nam",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0121",
+      "text": "Kiến tha lâu cũng đầy tổ — đừng coi thường một buổi ôn ngắn 15 phút.",
+      "author": "Tục ngữ Việt Nam",
+      "tags": [
+        "lastcall",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0122",
+      "text": "Lửa thử vàng, gian nan thử sức.",
+      "author": "Tục ngữ Việt Nam",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0123",
+      "text": "Thất bại là mẹ thành công — ghi ngay câu sai vào Sổ lỗi sai để không vấp lần hai.",
+      "author": "Tục ngữ Việt Nam",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0124",
+      "text": "Chớ thấy sóng cả mà ngã tay chèo.",
+      "author": "Tục ngữ Việt Nam",
+      "tags": [
+        "evening",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0125",
+      "text": "Một giờ buổi sáng bằng hai giờ buổi tối nếu bạn giữ được sự tập trung.",
+      "author": "Ngạn ngữ học đường",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0126",
+      "text": "Hôm nay bạn trốn tránh kỷ luật bao nhiêu, ngày thi bạn sẽ trả giá bấy nhiêu.",
+      "author": "Ngạn ngữ học đường",
+      "tags": [
+        "nudge",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0127",
+      "text": "Ánh đèn bàn lúc 22 giờ tối không bao giờ phản bội người chịu khó.",
+      "author": "Ngạn ngữ học đường",
+      "tags": [
+        "evening",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0128",
+      "text": "Tương lai không trả công cho lời hứa suông, chỉ trả công cho những trang bài bạn đã làm xong.",
+      "author": "Ngạn ngữ học đường",
+      "tags": [
+        "nudge",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0129",
+      "text": "Mọi kỳ tích điểm số đều là tên gọi khác của sự nỗ lực âm thầm.",
+      "author": "Ngạn ngữ học đường",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0130",
+      "text": "Nếu không muốn hối tiếc khi bước ra khỏi phòng thi, đừng dễ dãi với bản thân lúc này.",
+      "author": "Ngạn ngữ học đường",
+      "tags": [
+        "lastcall",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0131",
+      "text": "Hiện tại là bản nháp quyết định tương lai — viết nó thật chỉn chu.",
+      "author": "Nikola Tesla",
+      "tags": [
+        "morning",
+        "general"
+      ]
+    },
+    {
+      "id": "q0132",
+      "text": "Bạn không thể dạy ai bất cứ điều gì; bạn chỉ có thể giúp họ tự tìm ra nó bên trong chính mình.",
+      "author": "Galileo Galilei",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0133",
+      "text": "Sự tập trung bền bỉ vào một mục tiêu rõ ràng sẽ phá tan mọi rào cản.",
+      "author": "Alexander Graham Bell",
+      "tags": [
+        "nudge",
+        "general"
+      ]
+    },
+    {
+      "id": "q0134",
+      "text": "Hãy học như thể bạn sẽ sống mãi, và kỷ luật như thể ngày mai là ngày thi.",
+      "author": "Mahatma Gandhi",
+      "tags": [
+        "morning",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0135",
+      "text": "Tương lai phụ thuộc vào việc bạn làm ngay trong ngày hôm nay.",
+      "author": "Mahatma Gandhi",
+      "tags": [
+        "morning",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0136",
+      "text": "Sức mạnh không đến từ năng lực thể chất mà đến từ ý chí bất khuất.",
+      "author": "Mahatma Gandhi",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0137",
+      "text": "Ai kiên nhẫn kiểm soát được một khoảnh khắc lười biếng sẽ tránh được cả tuần hối tiếc.",
+      "author": "Ngạn ngữ phương Đông",
+      "tags": [
+        "nudge",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0138",
+      "text": "Đừng so sánh chương 1 của mình với chương 20 của người khác — chỉ cần hôm nay bạn tiến lên 1 trang.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "morning",
+        "general"
+      ]
+    },
+    {
+      "id": "q0139",
+      "text": "Muốn đạt kết quả khác biệt, hãy giữ kỷ luật đúng lúc số đông bắt đầu bỏ cuộc.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "evening",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0140",
+      "text": "Không ai trượt vì đề khó bằng trượt vì chủ quan bỏ qua những lỗi sai cơ bản.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0141",
+      "text": "Sự tự tin trong phòng thi không đến từ cầu may, mà đến từ số đề bạn đã bấm giờ làm thật.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "morning",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0142",
+      "text": "Đọc lướt công thức cho cảm giác mình biết; tự đặt bút giải lại mới biết mình thật sự hiểu.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "nudge",
+        "general"
+      ]
+    },
+    {
+      "id": "q0143",
+      "text": "Mỗi câu sai hôm nay sửa xong là một cái bẫy đã bị gỡ trước ngày thi thật.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0144",
+      "text": "Đừng đợi đầu óc hoàn hảo mới học; chính việc ngồi xuống học sẽ sắp xếp lại đầu óc bạn.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "nudge",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0145",
+      "text": "Chiến thắng khó nhất trong ngày là 5 phút đầu đặt điện thoại xuống và mở vở ra.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "nudge",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0146",
+      "text": "Chuỗi ngày học không chỉ là con số — nó là bằng chứng bạn biết giữ lời hứa với chính mình.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "evening",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0147",
+      "text": "Thà làm xong một buổi ôn chưa hoàn hảo còn hơn lên một kế hoạch thật đẹp rồi bỏ trống.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "nudge",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0148",
+      "text": "Não bộ ghi nhớ tốt nhất khi bạn buộc nó tự nhớ lại, không phải khi bạn nhìn chằm chằm vào lời giải.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0149",
+      "text": "Ngủ đủ giấc sau khi ôn bài giúp bộ não khóa chặt kiến thức vừa học vào trí nhớ dài hạn.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "evening",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0150",
+      "text": "Tắt thông báo mạng xã hội trong 25 phút là khoản đầu tư dễ nhất để tăng gấp đôi tốc độ làm bài.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "nudge",
+        "general"
+      ]
+    },
+    {
+      "id": "q0151",
+      "text": "Thắng được buổi sáng là bạn đã cầm chắc 70% chiến thắng của cả ngày hôm nay.",
+      "author": "Kỷ luật buổi sáng",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0152",
+      "text": "Mở màn ngày mới bằng 15 phút công thức sẽ khiến cả ngày học nhẹ hơn hẳn.",
+      "author": "Kỷ luật buổi sáng",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0153",
+      "text": "Đừng bắt đầu ngày mới bằng việc lướt điện thoại — hãy bắt đầu bằng mục tiêu của riêng bạn.",
+      "author": "Kỷ luật buổi sáng",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0154",
+      "text": "Đầu óc buổi sáng là tờ giấy trắng sắc nét nhất, hãy nạp kiến thức trọng tâm trước tiên.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0155",
+      "text": "Giữ được nhịp buổi sáng đều đặn, bạn sẽ không bao giờ phải chạy nước rút hoảng loạn lúc khuya.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0156",
+      "text": "Một buổi sáng kỷ luật tạo ra hiệu ứng domino kéo cả ngày đi đúng quỹ đạo.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0157",
+      "text": "Khóa chuỗi sớm từ buổi sáng để tối nay bạn được học trong tâm thế chủ động.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0158",
+      "text": "Lịch hôm nay đã xếp sẵn, việc duy nhất cần làm là bắt đầu từ gạch đầu dòng đầu tiên.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0159",
+      "text": "Hôm nay không cần học mọi thứ — chỉ cần hoàn thành trọn vẹn từng ca trong kế hoạch.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0160",
+      "text": "Ca học sáng ngắn nhưng có võ: 20 phút nhẩm công thức lúc tỉnh táo bằng cả tiếng học mệt buổi tối.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0161",
+      "text": "Mỗi buổi sáng thức dậy, đồng hồ đếm ngược kỳ thi lại trừ đi 1 ngày — đừng để ngày này trôi vô nghĩa.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0162",
+      "text": "Người có kế hoạch rõ ràng từ sáng hiếm khi bị cảm xúc kéo lệch đường.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0163",
+      "text": "Chốt xong 1 buổi đầu ngày, ngọn lửa chuỗi sáng ngay lập tức — phần còn lại của ngày chỉ việc tăng tốc.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0164",
+      "text": "Đừng đợi chiều rảnh mới học, vì buổi chiều luôn phát sinh việc bất ngờ.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0165",
+      "text": "Mở mắt ra là chọn giữa hai con đường: tiến thêm một bước hoặc đứng yên nhìn người khác vượt qua.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0166",
+      "text": "Hôm nay giải thêm 1 đề chuẩn là giảm đi một phần lo lắng trong phòng thi.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0167",
+      "text": "Bắt đầu bằng việc khó nhất lúc tinh thần còn đầy pin, cuối ngày sẽ cực kỳ nhẹ nhõm.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0168",
+      "text": "Rà lại 3 lỗi sai hôm qua ngay buổi sáng giúp bộ não khóa chặt không vấp lại.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0169",
+      "text": "Không cần hào hứng, chỉ cần đúng giờ — sự đều đặn sẽ tự sinh ra kết quả.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0170",
+      "text": "Bàn học gọn gàng, điện thoại úp xuống, bấm giờ 25 phút — công thức khởi động không bao giờ trượt.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0171",
+      "text": "Một buổi sáng tập trung sâu đánh bại cả ngày ngồi học lơ đãng.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0172",
+      "text": "Kỳ thi không chờ ai sẵn sàng, nhưng luôn ưu ái người chịu khó mỗi sáng.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0173",
+      "text": "Hôm nay là cơ hội mới để nâng kỷ lục chuỗi ngày của chính bạn.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0174",
+      "text": "Đặt mục tiêu hoàn thành tối thiểu 80% lịch hôm nay để mở khóa Ngày Hoàn Hảo.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0175",
+      "text": "Uống một cốc nước, hít thở sâu và bắt đầu ca đầu tiên thật gọn gàng.",
+      "author": "Kỷ luật buổi sáng",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0176",
+      "text": "Thói quen tốt được đúc trong những buổi sáng bình thường, không phải trong những lời thề hào nhoáng.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0177",
+      "text": "Đừng để đến tối muộn mới giật mình nhớ ra hôm nay chưa mở vở.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0178",
+      "text": "Tự thưởng cho bản thân cảm giác nhẹ đầu vào buổi tối bằng cách làm nghiêm túc ngay từ sáng.",
+      "author": "Kỷ luật buổi sáng",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0179",
+      "text": "Đọc trước mục tiêu hôm nay trong 30 giây giúp não bộ tự lọc bỏ những thứ không liên quan.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0180",
+      "text": "Từng viên gạch đặt đúng chỗ mỗi sáng sẽ xây nên thành trì điểm số vững chắc.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0181",
+      "text": "Ngày mới bắt đầu: giữ lời hứa với bản thân ngay từ ca học đầu tiên.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0182",
+      "text": "Đừng nhìn cả núi bài tập rồi nản — chỉ cần nhìn đúng 1 buổi ngay trước mắt sáng nay.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0183",
+      "text": "Kiến thức khó nhất nên được chạm vào lúc mắt còn sáng và đầu còn trong.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0184",
+      "text": "Sáng nay bạn thắng cơn lười 1 lần, cả ngày hôm nay bạn sẽ dễ dàng thắng tiếp 3 lần nữa.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0185",
+      "text": "Cứ làm đều như đồng hồ, đến ngày thi bạn sẽ bất ngờ vì sự bình tĩnh của chính mình.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0186",
+      "text": "Không ai hối hận vì sáng nay mình đã học quá nghiêm túc.",
+      "author": "Kỷ luật buổi sáng",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0187",
+      "text": "Mỗi buổi sáng không lãng phí là một lợi thế tích lũy không ai lấy đi được.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0188",
+      "text": "Đừng kiểm tra tin nhắn trước khi kiểm tra lịch học của chính mình.",
+      "author": "Kỷ luật buổi sáng",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0189",
+      "text": "Khởi động chậm 10 phút kéo theo cả buổi sáng bị vỡ nhịp — vào việc đúng giờ luôn nhé.",
+      "author": "Kỷ luật buổi sáng",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0190",
+      "text": "Ôn lại công thức cốt lõi buổi sáng giúp bạn xử lý bài tập buổi tối nhanh gấp đôi.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0191",
+      "text": "Bình tĩnh, tập trung, làm đến nơi đến chốn — đó là phong thái của người làm chủ kỳ thi.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0192",
+      "text": "Hôm nay mỗi trang giấy nháp bạn viết kín là một bước tiến gần hơn tới điểm mục tiêu.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0193",
+      "text": "Đừng chạy theo tốc độ của người khác; hãy giữ chắc nhịp độ kỷ luật của riêng mình.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0194",
+      "text": "Còn sớm là còn chủ động — đừng đợi sát giờ thi mới ước mình có thêm một ngày.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0195",
+      "text": "Một buổi sáng gọn gàng đánh thức cảm giác tự chủ cho cả 16 tiếng tiếp theo.",
+      "author": "Kỷ luật buổi sáng",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0196",
+      "text": "Học đúng trọng tâm, ghi đúng lỗi sai, bấm giờ đúng chuẩn — ngày mới bắt đầu!",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0197",
+      "text": "Sức mạnh của chuỗi ngày nằm ở việc hôm nay bạn vẫn có mặt, bất kể thời tiết hay tâm trạng.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0198",
+      "text": "Tự giác từ sáng sớm là dấu hiệu rõ nhất của người sắp bứt phá.",
+      "author": "Kỷ luật buổi sáng",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0199",
+      "text": "Gấp lại sự chần chừ của hôm qua, hôm nay đánh sạch từng buổi học trong lịch.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0200",
+      "text": "Một phút tập trung thật sự đáng giá hơn mười phút ngồi lo lắng về đề thi.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "id": "q0201",
+      "text": "Trì hoãn không làm bài tập biến mất — nó chỉ dồn áp lực sang tối muộn hơn.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0202",
+      "text": "Quy tắc 5 phút: tự nhủ chỉ ngồi học đúng 5 phút thôi, phần còn lại quán tính sẽ lo.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0203",
+      "text": "Mỗi lần bạn bấm 'để 10 phút nữa', sự lười biếng lại mạnh thêm một nấc.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0204",
+      "text": "Đặt điện thoại ra xa tầm tay 2 mét, mở vở ra ngay lúc này.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0205",
+      "text": "Sự khác biệt giữa điểm 7 và điểm 9 thường nằm ở việc bạn có ngồi vào bàn đúng giờ hôm nay không.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0206",
+      "text": "Bạn đã mất công lập lịch rất kỹ — đừng tự tay phá vỡ công sức của chính mình.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0207",
+      "text": "Không cần cảm hứng để mở một tập đề; chỉ cần tay cầm bút và đồng hồ bắt đầu chạy.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0208",
+      "text": "Lướt thêm 15 phút mạng xã hội không làm bạn đỡ mệt hơn, chỉ làm bạn thấy áy náy hơn.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0209",
+      "text": "Đang trễ 15 phút không sao cả — cứu ngay 75 phút còn lại của ca học này!",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0210",
+      "text": "Bắt đầu muộn 15 phút vẫn tốt gấp trăm lần bỏ luôn cả buổi học.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0211",
+      "text": "Cảm giác ngại học chỉ kéo dài đúng 3 phút đầu sau khi bạn thực sự cầm bút viết dòng đầu tiên.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0212",
+      "text": "Mạng xã hội và game ngày mai vẫn ở đó, nhưng ngày thi thì đang tiến sát từng giờ.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0213",
+      "text": "Chỉ cần xử lý xong câu số 1 là cơn lười tự khắc tan biến.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0214",
+      "text": "Đừng thương lượng với sự lười biếng — bạn chưa bao giờ thắng khi thương lượng với nó.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0215",
+      "text": "Bấm Pomodoro 25 phút ngay: hết 25 phút bạn vừa có kiến thức vừa chắc chắn giữ được chuỗi.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0216",
+      "text": "Trễ 1 ca dễ kéo theo tâm lý 'thôi mai học bù' — chặn đứng hiệu ứng đó ngay tại đây.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0217",
+      "text": "Kế hoạch nằm trên giấy không tự biến thành điểm số nếu bạn không vào bàn đúng giờ.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0218",
+      "text": "Hít một hơi, khóa các tab giải trí, làm gọn từng câu một.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0219",
+      "text": "Mọi lý do để trì hoãn lúc này đều nghe rất hợp lý, nhưng tất cả đều dẫn về cùng một kết quả kém.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0220",
+      "text": "Đừng chờ đến lúc hết giờ mới hối hả — vào bàn ngay khi bạn còn đủ thời gian làm kỹ.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0221",
+      "text": "Cứ chạm tay vào tờ đề là bạn đã vượt qua 80% sức ỳ của não bộ.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0222",
+      "text": "Môn càng ngại mở ra lại chính là môn giúp bạn kéo điểm nhiều nhất nếu chịu ngồi học.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0223",
+      "text": "Tự hỏi: 1 tiếng nữa bạn muốn cảm thấy nhẹ nhõm vì đã học xong hay bực mình vì vừa lướt vô nghĩa?",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0224",
+      "text": "Kỷ luật được đo chính xác vào khoảnh khắc bạn không muốn làm nhưng vẫn mở sách ra.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0225",
+      "text": "Tắt tiếng điện thoại, bật đồng hồ đếm ngược, biến 30 phút tới thành vùng bất khả xâm phạm.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0226",
+      "text": "Đừng để một buổi học bị trôi chỉ vì một đoạn video ngắn 60 giây kéo dài thành 1 tiếng.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0227",
+      "text": "Nếu bài quá dài, chia đôi ra: làm trọn 10 câu đầu trước, đừng bỏ cả buổi.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0228",
+      "text": "Thời gian trôi đi giống nhau với mọi học sinh; thứ tạo ra khoảng cách là ai ngồi vào bàn sớm hơn.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0229",
+      "text": "Chỉ cần mở đúng tài liệu đang gắn trong buổi học là bạn đã đi đúng hướng rồi.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0230",
+      "text": "Học tập trung 45 phút rồi nghỉ thật thoải mái sướng hơn nhiều so với vừa chơi vừa lo thi.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0231",
+      "text": "Chậm 15 phút là tín hiệu nhắc bạn quay lại quỹ đạo, không phải cái cớ để bỏ lịch.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0232",
+      "text": "Đừng biến 'học bù ngày mai' thành khoản nợ không bao giờ trả hết trước ngày thi.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0233",
+      "text": "Ngồi thẳng lưng, mở vở ghi và bắt đầu viết dòng đầu tiên ngay bây giờ.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0234",
+      "text": "Sự tập trung không tự xuất hiện — bạn phải chủ động cắt bỏ xao nhãng để gọi nó về.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0235",
+      "text": "Mỗi lần bạn thắng được sự trì hoãn, lòng tự tin của bạn tăng lên thấy rõ.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0236",
+      "text": "Đừng để tâm trạng 5 phút quyết định kết quả cả một học kỳ.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0237",
+      "text": "Làm ngay bây giờ thì mệt 1 tiếng; bỏ qua thì lo lắng suốt cả tuần thi.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0238",
+      "text": "Mở Pomodoro 15 phút đầu tiên — vượt qua mốc đó bạn sẽ tự muốn học tiếp.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0239",
+      "text": "Một đề thi thử làm trọn vẹn hôm nay cứu bạn khỏi vô số bỡ ngỡ lúc phát đề thật.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0240",
+      "text": "Tạm gác mọi chuyện bên lề trong 1 tiếng tới; không gì gấp hơn việc giữ đúng tiến độ ôn thi.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0241",
+      "text": "Tập trung giải quyết 1 việc một lúc — đa nhiệm là kẻ thù số 1 của trí nhớ.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0242",
+      "text": "Đừng đọc lại phần mình đã thuộc cho có cảm giác bận rộn; lao thẳng vào phần còn yếu.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0243",
+      "text": "Mỗi câu hỏi bạn tự bấm giờ làm lúc này là một lần tập dượt phản xạ phòng thi.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0244",
+      "text": "Bàn học đang chờ, tài liệu đã mở sẵn — bước cuối cùng chỉ là quyết định của bạn ngay giây này.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0245",
+      "text": "Đừng xem đồng hồ để chờ hết giờ; hãy xem đồng hồ để thấy mình xử lý xong bao nhiêu câu.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0246",
+      "text": "Bỏ qua 1 buổi hôm nay khiến lịch ngày mai phình to gấp đôi — dứt điểm luôn tối nay!",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0247",
+      "text": "Sự nghiêm túc của bạn lúc không ai giám sát mới quyết định vị trí của bạn trên bảng điểm.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0248",
+      "text": "Hành động nhỏ ngay lập tức luôn thắng ý định lớn để dành cho ngày mai.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0249",
+      "text": "Khó ở câu đầu tiên, quen ở câu thứ năm, tự tin ở câu thứ mười — cứ bắt đầu đã!",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0250",
+      "text": "Đặt bút xuống nháp ngay, bộ não sẽ tự chuyển sang chế độ giải bài.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0251",
+      "text": "Đã 20:30 rồi — đừng để cả một ngày trôi qua mà không để lại dấu vết tiến bộ nào.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0252",
+      "text": "Buổi tối là khung giờ vàng để chốt chuỗi và vá lỗ hổng trước khi ngày kết thúc.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0253",
+      "text": "Một buổi tối tập trung 30 phút có thể cứu trọn mạch kỷ luật bạn đã dày công xây dựng.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0254",
+      "text": "Đừng tự nhủ 'hôm nay mệt quá, để mai' — ngày mai cũng sẽ có bài vở của ngày mai.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0255",
+      "text": "Tối nay bạn chọn bảo vệ chuỗi hay chọn tiếc nuối khi mở máy sáng mai?",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0256",
+      "text": "Chỉ cần 15 phút Pomodoro hoặc hoàn thành 1 buổi ôn là ngọn lửa hôm nay sáng rực ngay.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0257",
+      "text": "Người giữ được chuỗi dài không phải người lúc nào cũng rảnh, mà là người không bỏ cuộc vào những tối bận nhất.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0258",
+      "text": "Khép lại buổi tối bằng một dấu tick xanh sẽ giúp bạn ngủ ngon hơn nhiều lần.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0259",
+      "text": "Đừng để đến 22:30 mới cuống cuồng cứu chuỗi — xử lý gọn ngay từ bây giờ!",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0260",
+      "text": "Tối nay làm xong 1 đề nhỏ hoặc rà sạch Sổ lỗi sai là bạn đã đi trước chính mình của hôm qua.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0261",
+      "text": "Ánh sáng trên bàn học buổi tối chính là thứ biến lo âu thành sự tự tin.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0262",
+      "text": "Bạn đã kiên trì đến tận đây — tuyệt đối đừng để sự lơ là tối nay làm đứt mạch.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0263",
+      "text": "Tắt mọi thứ gây nhiễu 20 phút, khóa chắc chuỗi hôm nay rồi muốn nghỉ ngơi lúc nào cũng nhẹ đầu.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0264",
+      "text": "Nếu cả ngày hôm nay quá bận, 15 phút học sâu tối nay vẫn là một chiến thắng trọn vẹn.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0265",
+      "text": "Đừng đợi cảm giác 'muốn học' vào lúc 8 giờ rưỡi tối — hãy dùng kỷ luật để ngồi vào bàn.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0266",
+      "text": "Kỳ thi đang đếm ngược từng ngày; mỗi buổi tối bị bỏ trống là một cơ hội mất vĩnh viễn.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0267",
+      "text": "Mở Sổ lỗi sai ra xem lại 5 câu từng làm nhầm — vừa nhanh vừa trúng trọng tâm đề thi.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0268",
+      "text": "Kỷ luật buổi tối tách biệt người chỉ mong điểm cao với người thực sự chạm tay vào nó.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0269",
+      "text": "Học một chút nhưng đều mỗi tối tốt gấp nhiều lần thức trắng một đêm rồi kiệt sức.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0270",
+      "text": "Đặt mục tiêu nhỏ thôi: 1 phiên Pomodoro 25 phút ngay lúc này, không trì hoãn.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0271",
+      "text": "Bất kỳ ngày nào bạn không bỏ cuộc đều là ngày bạn trở nên cứng cỏi hơn.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0272",
+      "text": "Kiểm tra lại lịch tối nay: còn ca nào chưa tick thì dứt điểm sớm để còn đi ngủ đúng giờ.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0273",
+      "text": "Cảm giác hài lòng lúc gập sách đi ngủ luôn xứng đáng với 30 phút tập trung buổi tối.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0274",
+      "text": "Đừng để một buổi tối lướt điện thoại đánh đổi mất công sức cả tuần giữ chuỗi.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0275",
+      "text": "Một trang ghi chép rõ ràng tối nay có thể giúp bạn ăn trọn 0,5 đến 1 điểm trong bài thi.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0276",
+      "text": "Khi bạn giữ được lời hứa với bản thân vào cuối ngày, sự tự trọng tăng lên gấp bội.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0277",
+      "text": "Chốt chuỗi sớm lúc 20:30 để báo động 22:30 tối nay tự hủy và bạn được nghỉ ngơi trọn vẹn.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0278",
+      "text": "Đừng sợ buổi tối học không đủ nhiều — chỉ cần sợ buổi tối để trống hoàn toàn.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0279",
+      "text": "Cầm bút lên làm nhanh 10 câu trắc nghiệm nền tảng để giữ nhịp phản xạ.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0280",
+      "text": "Sự bền bỉ không ồn ào; nó nằm ở việc tối nào bạn cũng xuất hiện bên bàn học.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0281",
+      "text": "Mỗi tối ôn thêm một dạng bài khó là bớt đi một nỗi sợ khi cầm đề thi.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0282",
+      "text": "Hôm nay chưa hoàn hảo cũng không sao, miễn là trước khi ngủ bạn đã thắp sáng chuỗi.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0283",
+      "text": "Não bộ tổng hợp kiến thức cực tốt ngay trước giờ ngủ — tranh thủ ôn công thức trọng tâm đi!",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0284",
+      "text": "Đừng để lượt Đóng băng chuỗi phải hy sinh vì một buổi tối chỉ mải lướt màn hình.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0285",
+      "text": "Mất 15 phút để giữ chuỗi, nhưng mất cả tuần mới xây lại được đà tâm lý nếu để đứt.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0286",
+      "text": "Tối nay học ít nhất 15 phút — giữ vững nguyên tắc 'không bao giờ về 0'.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0287",
+      "text": "Ai kiểm soát được khung giờ 20:00–22:30 sẽ làm chủ hoàn toàn kết quả học kỳ.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0288",
+      "text": "Thay vì lo lắng kỳ thi sắp tới, hãy chuyển nỗi lo đó thành 25 phút giải bài ngay bây giờ.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0289",
+      "text": "Đừng chờ nước đến chân mới nhảy; nhảy ngay tối nay khi bạn vẫn còn thời gian chuẩn bị.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0290",
+      "text": "Ghi nhớ một quy tắc đơn giản: chưa khóa chuỗi thì chưa hết việc hôm nay.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0291",
+      "text": "Sức bền mùa thi đến từ việc tối nào cũng làm vừa đủ, không bỏ bẵng cũng không đốt sức vô ích.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0292",
+      "text": "Nhìn vào số ngày thi còn lại — tối nay chắc chắn xứng đáng ít nhất 1 phiên tập trung nghiêm túc.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0293",
+      "text": "Một buổi tối kỷ luật nhỏ tạo ra khác biệt lớn khi cộng dồn suốt cả năm học.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0294",
+      "text": "Mở app ra, chọn 1 môn cần vá nhất tối nay và bấm Pomodoro chạy ngay.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0295",
+      "text": "Không cần ai nhắc nhiều lần — tự ngồi vào bàn lúc 20:30 là bản lĩnh của chính bạn.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0296",
+      "text": "22:30 rồi! Chỉ còn 90 phút trước nửa đêm — đừng để chuỗi đứt ngay phút 89.",
+      "author": "Báo động giữ chuỗi",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0297",
+      "text": "Mười lăm phút ngay bây giờ hay hối tiếc lúc 00:01 — quyết định nằm trong tay bạn.",
+      "author": "Báo động giữ chuỗi",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0298",
+      "text": "Đừng tắt thông báo rồi đi ngủ khi chuỗi vẫn còn trống — 15 phút Pomodoro là đủ cứu mạch!",
+      "author": "Báo động giữ chuỗi",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0299",
+      "text": "Nếu đêm nay bạn dễ dãi cho qua, đêm mai sự lười biếng sẽ đòi thêm một ngoại lệ nữa.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0300",
+      "text": "Ngọn lửa chuỗi đang yếu dần — vào bàn làm nhanh 15 phút trước khi đồng hồ điểm 00:00!",
+      "author": "Báo động giữ chuỗi",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0301",
+      "text": "Sát ngày thi rồi, tuyệt đối không cho phép một ngày trắng trơn không có nổi 15 phút học.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0302",
+      "text": "Hôm nay dù bận đến đâu, 15 phút cuối ngày rà công thức cũng đủ giữ trọn danh dự kỷ luật.",
+      "author": "Báo động giữ chuỗi",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0303",
+      "text": "Đừng để lượt Đóng băng chuỗi bị đốt oan chỉ vì bạn ngại bỏ ra đúng 15 phút.",
+      "author": "Báo động giữ chuỗi",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0304",
+      "text": "Chốt nhanh 1 phiên 15 phút rồi đi ngủ trước 23:00 — vừa giữ chuỗi vừa đảm bảo giấc ngủ!",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0305",
+      "text": "Đồng hồ không dừng lại chờ bạn sẵn sàng — bật Pomodoro cứu chuỗi ngay lúc này.",
+      "author": "Báo động giữ chuỗi",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0306",
+      "text": "Những người giữ được chuỗi 30, 100 ngày đều từng trải qua đúng khoảnh khắc 22:30 này và chọn KHÔNG bỏ cuộc.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0307",
+      "text": "Một quyết định đứng dậy lúc 22:30 đáng giá hơn mười lời hứa hẹn sẽ chăm chỉ từ tuần sau.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0308",
+      "text": "Còn kịp! Mở Sổ kiến thức rà 1 chương + chạy Pomodoro 15 phút là khóa an toàn chuỗi hôm nay.",
+      "author": "Báo động giữ chuỗi",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0309",
+      "text": "Đừng để công sức nhiều ngày qua rơi về số 0 chỉ vì lười thêm một chút tối nay.",
+      "author": "Báo động giữ chuỗi",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0310",
+      "text": "Cơ hội cuối cùng trong ngày: 15 phút tập trung tuyệt đối, không viện cớ.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0311",
+      "text": "Đặt mọi lý do sang một bên trong đúng 15 phút — xong là chuỗi an toàn, bạn được ngủ yên.",
+      "author": "Báo động giữ chuỗi",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0312",
+      "text": "Phút chót là lúc bản lĩnh lên tiếng rõ nhất: cứu chuỗi ngay trước 00:00!",
+      "author": "Báo động giữ chuỗi",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0313",
+      "text": "Sáng mai mở điện thoại ra, bạn muốn thấy con số chuỗi tăng thêm +1 hay thấy nó bị đóng băng?",
+      "author": "Báo động giữ chuỗi",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0314",
+      "text": "Không cần làm hết cả đề lúc 22:30 — chỉ cần rà kỹ 1 chuyên đề trong 15 phút để không đứt mạch.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0315",
+      "text": "Lưới an toàn Đóng băng chỉ dành cho lúc ốm thật sự, không dành cho lúc còn thức lướt điện thoại.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0316",
+      "text": "15 phút bằng đúng thời gian xem vài clip ngắn — đổi nó lấy một ngày giữ chuỗi xứng đáng hơn nhiều!",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0317",
+      "text": "Rà nhanh 5 công thức hay quên + 15 phút Pomodoro: chốt sổ ngày hôm nay thật đàng hoàng.",
+      "author": "Báo động giữ chuỗi",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0318",
+      "text": "Chuỗi gãy rất dễ kéo theo tâm lý bỏ bẵng nhiều ngày — chặn nó lại ngay lúc 22:30!",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0319",
+      "text": "Vẫn còn 90 phút trước khi qua ngày mới — đủ dư để bạn giữ chuỗi mà vẫn kịp ngủ sớm.",
+      "author": "Báo động giữ chuỗi",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0320",
+      "text": "Hổ trên màn hình chính đang chờ bạn thắp lại ngọn lửa trước nửa đêm đấy!",
+      "author": "Báo động giữ chuỗi",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0321",
+      "text": "Bắt đầu ngay giây này thì 22:45 đã xong — còn chần chừ nữa là mất sạch nhịp ngủ lẫn chuỗi.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0322",
+      "text": "Một ngày học dù tối giản nhất vẫn tốt gấp vạn lần một ngày bỏ trắng.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0323",
+      "text": "Đừng phá kỷ luật ngay sát kỳ thi — vào học nhanh 15 phút rồi nghỉ cho trọn vẹn.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0324",
+      "text": "Thắng bản thân lúc 22:30 là bằng chứng thép rằng bạn đủ lì để chinh phục kỳ thi.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0325",
+      "text": "Bấm vào thông báo này, chạy đồng hồ 15 phút, đọc lại Sổ lỗi sai — đơn giản mà hiệu quả cực cao.",
+      "author": "Báo động giữ chuỗi",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0326",
+      "text": "Chưa đến 00:00 thì trận đấu hôm nay chưa kết thúc — ghi bàn phút chót ngay!",
+      "author": "Báo động giữ chuỗi",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0327",
+      "text": "Kỷ luật thực thụ không chỉ sống vào những ngày rảnh rỗi; nó sống nhờ những pha cứu chuỗi lúc 22:30.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0328",
+      "text": "Mất chuỗi vì ốm thì không sao, mất chuỗi vì quên bấm 15 phút thì cực kỳ đáng tiếc.",
+      "author": "Báo động giữ chuỗi",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0329",
+      "text": "Chốt ngay 15 phút ôn tập trước 23:00 — tuyệt đối đừng thức khuya quá mức nhưng cũng đừng để trống ngày.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0330",
+      "text": "Đừng để ngày mai phải gánh thêm cảm giác hụt hẫng vì hôm nay đứt chuỗi.",
+      "author": "Báo động giữ chuỗi",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0331",
+      "text": "Một cú bấm Pomodoro ngay lúc này bảo vệ toàn bộ thành quả chuỗi bạn đã tích lũy.",
+      "author": "Báo động giữ chuỗi",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0332",
+      "text": "Hôm nay còn thiếu đúng 15 phút nữa thôi — làm gọn rồi đi ngủ thật ngon!",
+      "author": "Báo động giữ chuỗi",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0333",
+      "text": "Lời nhắc cuối cùng của hôm nay: giữ vững ngọn lửa kỷ luật trước khi đồng hồ sang ngày mới.",
+      "author": "Báo động giữ chuỗi",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0334",
+      "text": "Tự chứng minh cho bản thân thấy bạn nói được làm được — 15 phút bắt đầu ngay!",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0335",
+      "text": "Khoảnh khắc bạn chọn học thay vì bỏ cuộc lúc 22:30 chính là lúc bạn vượt lên chính mình.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0336",
+      "text": "Làm đề mà không chấm và chữa lỗi sai thì mới đi được một nửa chặng đường.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0337",
+      "text": "Mỗi lỗi sai được ghi rõ nguyên nhân và cách sửa sẽ không còn cơ hội cướp điểm của bạn nữa.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0338",
+      "text": "Đọc kỹ yêu cầu đề, gạch chân từ khóa phủ định ('không', 'sai', 'trừ') — cứu hàng loạt điểm oan.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0339",
+      "text": "20 câu nhận biết – thông hiểu là nền điểm chắc ăn nhất: làm nhanh nhưng tuyệt đối không ẩu.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0340",
+      "text": "Gặp câu vận dụng cao bị kẹt quá 2 phút, đánh dấu lại rồi đi tiếp — đừng để 1 câu đốt sạch giờ làm bài.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0341",
+      "text": "Kiểm tra đơn vị đo và chế độ Rad/Deg máy tính Casio trước khi bấm câu đầu tiên.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0342",
+      "text": "Câu Đúng/Sai đòi hỏi kiểm chứng từng ý độc lập — đừng đoán theo cảm tính mà mất sạch điểm cả câu.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0343",
+      "text": "Câu Trả lời ngắn luôn kiểm tra lại yêu cầu làm tròn (hàng đơn vị, hàng phần mười, hàng phần trăm).",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0344",
+      "text": "Ôn theo phương pháp lặp lại ngắt quãng (cách 1 ngày – 3 ngày – 7 ngày) giúp nhớ sâu gấp 3 lần học nhồi.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0345",
+      "text": "Đóng sách lại và tự viết ra sơ đồ công thức trên giấy trắng — chỗ nào bị khựng là chỗ cần ôn ngay.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0346",
+      "text": "Hiểu bản chất công thức giúp bạn suy ra lại được ngay cả khi vào phòng thi lỡ quên.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0347",
+      "text": "Đừng tô dạ quang kín cả trang sách; chỉ đánh dấu duy nhất điều bạn từng làm sai.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0348",
+      "text": "Một giờ tự giải đề trong im lặng giá trị hơn ba giờ xem lời giải mẫu gật gù.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0349",
+      "text": "Mỗi khi làm xong một câu khó, hãy tóm tắt lại ý tưởng chìa khóa trong đúng 1 dòng.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0350",
+      "text": "Sổ lỗi sai càng dày ở nhà thì bài thi ở trường càng ít vết gạch đỏ.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0351",
+      "text": "Đừng học kiểu chờ nước tới cổ; học đều từng ngày giúp bạn bước vào lớp 12 với nền tảng cực chắc.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0352",
+      "text": "Điểm số cao là hệ quả tự nhiên của quá trình rèn luyện có phương pháp và có kỷ luật.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0353",
+      "text": "Gặp phần kiến thức khó không có nghĩa là bạn kém — nghĩa là não bộ bạn đang chuẩn bị lên cấp.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0354",
+      "text": "Chia mục tiêu lớn thành từng phiên 25 phút giúp giảm áp lực và tăng tốc độ hoàn thành.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0355",
+      "text": "Hết mỗi phiên Pomodoro, đứng dậy uống nước 5 phút thay vì cầm điện thoại lướt — não sẽ hồi pin nhanh hơn.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0356",
+      "text": "Chất lượng giờ học được đo bằng số lỗ hổng bạn vá được, không phải số giờ ngồi lì trước bàn.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0357",
+      "text": "Bấm giờ thật khi làm đề thử để luyện áp lực tâm lý giống hệt phòng thi.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0358",
+      "text": "Môn tủ giúp bạn tự tin, nhưng vá môn yếu mới là thứ kéo tổng điểm lên vượt bậc.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0359",
+      "text": "Trước ngày thi không nên học dồn dạng quá lạ; hãy khóa chắc 100% kiến thức trọng tâm và Sổ lỗi sai.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0360",
+      "text": "Đừng đánh giá thấp sức mạnh của 30 phút ôn tập mỗi ngày nhân với 365 ngày.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0361",
+      "text": "Sự ổn định đánh bại những cơn bùng nổ nhất thời.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0362",
+      "text": "Kỷ luật không lấy đi niềm vui của bạn — nó bảo vệ tương lai của bạn khỏi sự hối tiếc.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0363",
+      "text": "Mỗi khi muốn bỏ cuộc, hãy nhớ lý do bạn bắt đầu xây dựng kế hoạch ôn thi này.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0364",
+      "text": "Đừng để cảm xúc nhất thời phá hỏng kỷ luật bạn đã rèn suốt nhiều tuần.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0365",
+      "text": "Chuẩn bị kỹ ở nhà giúp bạn dư thời gian soát lại toàn bộ đáp án trong 5 phút cuối giờ thi.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0366",
+      "text": "Ghi chép ngắn gọn bằng chính lời của mình giúp nhớ lâu hơn chép nguyên văn sách giáo khoa.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0367",
+      "text": "Kiến thức không tự động ở lại trong đầu nếu bạn không ôn nhắc lại đúng chu kỳ.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0368",
+      "text": "Người bình tĩnh nhất trong phòng thi luôn là người đã luyện nhiều đề nhất ở nhà.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0369",
+      "text": "Đừng chỉ đếm số ngày còn lại đến kỳ thi — hãy biến mỗi ngày còn lại đều trở nên đáng giá.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0370",
+      "text": "Sự tập trung là cơ bắp: càng rèn qua từng phiên Pomodoro, bạn càng ngồi học sâu được lâu hơn.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0371",
+      "text": "Học sâu một dạng bài cho thật chắc còn hơn lướt qua mười dạng mà dạng nào cũng mơ hồ.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0372",
+      "text": "Kiểm soát được điện thoại là bạn đã kiểm soát được hơn một nửa quỹ thời gian tự học.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0373",
+      "text": "Mỗi bài thi thử đạt điểm chưa như ý là một món quà cảnh báo sớm trước khi thi thật.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0374",
+      "text": "Chăm chỉ âm thầm, để bảng điểm tự lên tiếng.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0375",
+      "text": "Đừng sợ tốc độ chậm — chỉ cần đảm bảo ngày nào bạn cũng đang tiến về phía trước.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0376",
+      "text": "Một kế hoạch tốt cần đi kèm sự thực thi nghiêm túc từng ngày mới tạo ra đột phá.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0377",
+      "text": "Đặt mục tiêu cao để có hướng phấn đấu, và đặt bước hành động nhỏ để bắt đầu ngay lập tức.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0378",
+      "text": "Bạn không cần phải giỏi hơn tất cả mọi người ngay lập tức — chỉ cần giỏi hơn chính mình tuần trước.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0379",
+      "text": "Hình học không gian dễ hơn nhiều khi bạn chịu khó vẽ hình to, rõ và tách riêng từng mặt phẳng.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0380",
+      "text": "Gặp bài Vật lý hay Hóa học tính toán, luôn viết tóm tắt dữ kiện và đổi đơn vị chuẩn ngay dòng đầu.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0381",
+      "text": "Bài Văn nghị luận thuyết phục nằm ở dàn ý mạch lạc và dẫn chứng cụ thể, xác thực.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0382",
+      "text": "Tiếng Anh đọc hiểu luôn đọc câu hỏi trước để khoanh vùng từ khóa trong đoạn văn.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0383",
+      "text": "Môn Lịch sử và Sinh học dễ ghi nhớ gấp đôi khi bạn lập bảng so sánh các mốc và cơ chế.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0384",
+      "text": "Một thói quen học vững chắc từ lớp 11 là bệ phóng cực mạnh cho kỳ thi THPT Quốc gia lớp 12.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0385",
+      "text": "Rèn tính tự học hôm nay là đầu tư cho kỹ năng giá trị nhất suốt quãng đời đại học về sau.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0386",
+      "text": "Khi mệt hãy nghỉ 10 phút đúng nghĩa, đừng vừa mệt vừa cố lướt mạng làm não càng kiệt sức.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0387",
+      "text": "Mỗi dấu tick hoàn thành trong lịch là một viên gạch củng cố niềm tin vào bản thân.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0388",
+      "text": "Đừng đợi người khác nhắc mới học — tự chủ là đẳng cấp cao nhất của người học giỏi.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0389",
+      "text": "Thói quen nhỏ tạo nên bản lĩnh lớn.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0390",
+      "text": "Không có đường tắt đến kết quả bền vững, nhưng có con đường đúng nhờ kỷ luật mỗi ngày.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0391",
+      "text": "Giữ tinh thần lạnh khi gặp câu khó và giữ đôi tay chắc khi làm câu dễ.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0392",
+      "text": "Mỗi tuần tổng kết lại số phút tập trung giúp bạn nhìn thấy rõ sự trưởng thành của mình.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0393",
+      "text": "Đừng để những câu dễ bị mất điểm vì tính nhẩm vội — hãy kiểm tra lại phép tính cơ bản.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0394",
+      "text": "Ôn lại bài trong vòng 24 giờ sau khi học trên lớp giúp giữ lại tới 80% lượng kiến thức.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0395",
+      "text": "Càng chuẩn bị kỹ càng trước kỳ thi, tâm lý bước vào phòng thi càng nhẹ như đi dạo.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0396",
+      "text": "Sự kiên trì trong những ngày bình thường nhất tạo ra những kết quả phi thường nhất.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0397",
+      "text": "Một buổi học không bị điện thoại cắt ngang hiệu quả bằng ba buổi học bị phân tâm.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0398",
+      "text": "Học để hiểu sâu bản chất giúp bạn giải được cả những câu biến tấu lạ trong đề thi.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0399",
+      "text": "Hãy tôn trọng lịch học do chính mình đặt ra giống như tôn trọng một cuộc hẹn quan trọng.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0400",
+      "text": "Gặp lỗi sai lặp lại hai lần là dấu hiệu phải viết to nó ra giấy nhớ dán ngay góc bàn.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0401",
+      "text": "Mỗi chương ôn xong hãy tự kiểm tra bằng 5 câu hỏi nhanh không nhìn tài liệu.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0402",
+      "text": "Cân bằng giữa học sâu, vận động nhẹ và ngủ đủ giấc mới giúp trí nhớ đạt phong độ cao nhất.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0403",
+      "text": "Người chiến thắng không tìm lý do biện minh; họ tìm cách thích nghi và hoàn thành mục tiêu.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0404",
+      "text": "Áp lực mùa thi là chuyện bình thường — biến nó thành nhiên liệu tập trung thay vì sự hoang mang.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0405",
+      "text": "Giữ vững nhịp mỗi ngày, bạn sẽ thấy mọi kỳ thi chỉ là những cột mốc để mình bước qua.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0406",
+      "text": "Đi từng bước chắc chắn còn hơn chạy vội rồi vấp ngã ngay trước vạch đích.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0407",
+      "text": "Tự thưởng sau khi hoàn thành mục tiêu sẽ ngọt ngào hơn gấp trăm lần tự thưởng trước khi làm.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0408",
+      "text": "Trí nhớ yêu thích sự lặp lại và cấu trúc — gom công thức theo từng chủ đề rõ ràng.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0409",
+      "text": "Một câu hỏi khó giải ra bằng chính sức mình đáng giá hơn mười câu chép từ đáp án.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0410",
+      "text": "Đừng để một môn điểm chưa cao kéo tụt tinh thần cho các môn thi tiếp theo.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0411",
+      "text": "Xong môn nào đóng gói tâm lý môn đó lại, dồn 100% tập trung cho môn kế tiếp.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0412",
+      "text": "Sức mạnh của thói quen nằm ở chỗ nó vẫn hoạt động ngay cả những ngày bạn cạn động lực.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0413",
+      "text": "Đừng đánh cược tương lai vào may rủi khi bạn hoàn toàn có thể tự tạo ra sự chắc chắn bằng nỗ lực.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0414",
+      "text": "Giữ bàn học chỉ có đúng 1 quyển vở và 1 bộ đề của môn đang ôn — tối giản để tập trung tối đa.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0415",
+      "text": "Mỗi ngày giữ vững chuỗi là một lần bạn nâng cấp phiên bản kỷ luật hơn của chính mình.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0416",
+      "text": "Đừng đợi ai đó công nhận nỗ lực của bạn; chính bản thân bạn biết mình đã cố gắng bao nhiêu.",
+      "author": "Nguyên tắc kỷ luật",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0417",
+      "text": "Một phiên tập trung 25 phút không gián đoạn là đơn vị cơ bản tạo nên mọi điểm số lớn.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "morning",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0418",
+      "text": "Mọi kỹ năng khó đều từng là thứ bạn không biết gì vào ngày đầu tiên.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0419",
+      "text": "Người bỏ cuộc không bao giờ thắng, và người giữ vững kỷ luật không bao giờ bỏ cuộc.",
+      "author": "Vince Lombardi",
+      "tags": [
+        "general",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0420",
+      "text": "Càng đổ mồ hôi trên bàn ôn tập, càng ít lúng túng trong phòng thi.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "morning",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0421",
+      "text": "Sự tập trung biến 1 giờ bình thường thành 1 giờ hiệu suất cao.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "nudge",
+        "general"
+      ]
+    },
+    {
+      "id": "q0422",
+      "text": "Đừng chỉ đọc lướt đáp án rồi gật đầu — hãy che đáp án và tự giải lại từ đầu.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "general",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0423",
+      "text": "Sự rõ ràng diệt trừ sự trì hoãn: biết chính xác bài cần làm là làm được ngay.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "morning",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0424",
+      "text": "Bất kỳ thói quen tốt nào cũng cần qua giai đoạn đầu hơi gượng ép trước khi trở thành tự nhiên.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0425",
+      "text": "Hãy học vì phiên bản tự do và nhiều lựa chọn hơn của chính bạn ở năm lớp 12 và đại học.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "morning",
+        "general"
+      ]
+    },
+    {
+      "id": "q0426",
+      "text": "Khi bạn làm việc khó trước, mọi việc còn lại trong ngày đều trở nên nhẹ nhàng.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "morning",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0427",
+      "text": "Tắt bớt tiếng ồn xung quanh để nghe rõ suy nghĩ của chính mình khi giải toán.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "nudge",
+        "general"
+      ]
+    },
+    {
+      "id": "q0428",
+      "text": "Kẻ thù lớn nhất của tiến bộ không phải là bài khó, mà là sự tự mãn sau một lần đạt điểm khá.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0429",
+      "text": "Mỗi đề thi thử là một tấm gương phản chiếu trung thực phần kiến thức nào bạn còn lỏng.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0430",
+      "text": "Đừng cố học 5 môn cùng một lúc trong 1 tiếng; tập trung sâu 1 môn sẽ nhớ gấp nhiều lần.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "nudge",
+        "general"
+      ]
+    },
+    {
+      "id": "q0431",
+      "text": "Hôm nay tiết kiệm 15 phút học thì ngày thi phải trả bằng sự lúng túng suốt 60 phút.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "nudge",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0432",
+      "text": "Đặt mục tiêu cụ thể: 'làm xong 20 câu đầu trong 22 phút' hiệu quả hơn 'ngồi ôn Toán'.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "morning",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0433",
+      "text": "Sự kiên định nhỏ bé lặp lại mỗi ngày luôn mạnh hơn năng khiếu bị bỏ quên.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0434",
+      "text": "Hãy để lịch học dẫn đường thay vì để cảm xúc lên xuống quyết định giờ học.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "morning",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0435",
+      "text": "Một buổi tối tắt game sớm hơn 30 phút đủ để bạn ôn trọn một chương lý thuyết.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "evening",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0436",
+      "text": "Đừng tìm cách hoàn hảo ngay lần đầu; hãy tìm cách cải thiện rõ rệt ở lần làm lại thứ hai.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0437",
+      "text": "Người làm chủ được thời gian của mình sẽ làm chủ được kết quả của mình.",
+      "author": "Nguyên tắc kỷ luật",
+      "tags": [
+        "morning",
+        "general"
+      ]
+    },
+    {
+      "id": "q0438",
+      "text": "Giữ bàn tay chuyển động trên giấy nháp — suy nghĩ sẽ thông thoáng nhanh hơn ngồi nhìn màn hình.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "nudge",
+        "general"
+      ]
+    },
+    {
+      "id": "q0439",
+      "text": "Mỗi câu hỏi khó bạn tự mày mò ra lời giải sẽ nhớ rất lâu mà không cần học vẹt.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0440",
+      "text": "Khi sắp nản, hãy giảm kích thước bước đi xuống còn 15 phút — tuyệt đối không dừng hẳn.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "evening",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0441",
+      "text": "Đừng so sánh điểm thi thử hôm nay với ai; hãy so với điểm thi thử tuần trước của chính bạn.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0442",
+      "text": "Thành quả bền vững không đến từ may mắn mà đến từ hàng trăm buổi tự học lặng lẽ.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0443",
+      "text": "Một ngày học nghiêm túc mang lại giấc ngủ sâu và một buổi sáng đầy tự tin.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "evening",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0444",
+      "text": "Tự kiểm tra nhanh 3 công thức trước khi đi ngủ giúp bộ não tiếp tục củng cố chúng trong lúc ngủ.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "lastcall",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0445",
+      "text": "Kiến thức cốt lõi chiếm phần lớn điểm số — nắm thật chắc nền tảng trước khi săn câu vận dụng cao.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "morning",
+        "general"
+      ]
+    },
+    {
+      "id": "q0446",
+      "text": "Gặp câu sai đừng vội lật qua; dừng lại 2 phút hỏi 'vì sao mình chọn nhầm?' để không bao giờ lặp lại.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0447",
+      "text": "Kỷ luật hôm nay là tự do lựa chọn trường đại học bạn muốn vào ngày mai.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "morning",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0448",
+      "text": "Đừng để chiếc điện thoại đánh cắp thời gian đáng lẽ thuộc về ước mơ của bạn.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "nudge",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0449",
+      "text": "Mỗi buổi ôn ngắn đúng giờ đều đang xây dựng hình ảnh một người biết làm chủ bản thân.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "morning",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0450",
+      "text": "Sức mạnh thật sự nằm ở khả năng tiếp tục làm đúng kế hoạch ngay cả khi chẳng ai khen ngợi.",
+      "author": "Nguyên tắc kỷ luật",
+      "tags": [
+        "evening",
+        "general"
+      ]
+    },
+    {
+      "id": "q0451",
+      "text": "Nếu một việc mất chưa tới 15 phút để bắt đầu, hãy làm ngay lúc này thay vì suy nghĩ thêm.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "nudge",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0452",
+      "text": "Đọc kỹ đề là tiết kiệm thời gian; đọc ẩu rồi làm lại tốn thời gian gấp đôi.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0453",
+      "text": "Trình bày nháp rõ ràng từng bước giúp bạn soi ra lỗi dấu trừ và lỗi đổi đơn vị trong nháy mắt.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0454",
+      "text": "Không có ngày nào quá muộn để quay lại quỹ đạo kỷ luật — bắt đầu từ chính giờ này.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "nudge",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0455",
+      "text": "Một giờ tập trung tối đa cho bạn kết quả xứng đáng để nghỉ ngơi không áy náy.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "evening",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0456",
+      "text": "Người kiên trì luôn đến đích trước người thông minh nhưng hay bỏ dở giữa chừng.",
+      "author": "Nguyên tắc kỷ luật",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0457",
+      "text": "Mỗi chương sách bạn nắm chắc hôm nay giảm bớt gánh nặng cho cả học kỳ tới.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "morning",
+        "general"
+      ]
+    },
+    {
+      "id": "q0458",
+      "text": "Đừng chờ đến đêm trước ngày thi mới hối hận vì những buổi tối bỏ trống của tuần trước.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "evening",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0459",
+      "text": "Tự tạo thói quen mở Sổ lỗi sai đầu mỗi buổi ôn để vá ngay điểm yếu cũ.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "morning",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0460",
+      "text": "Đầu óc minh mẫn cần kỷ luật ăn ngủ đúng giờ — học sớm để ngủ trước 23:00!",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "evening",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0461",
+      "text": "Học tập là cuộc chạy marathon dài từ lớp 11 qua lớp 12; nhịp độ đều đặn quan trọng nhất.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0462",
+      "text": "Càng ít do dự trước khi ngồi vào bàn, bạn càng giữ được nhiều năng lượng cho việc giải bài.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0463",
+      "text": "Đừng để một ngày bận rộn xóa sổ thành quả cả tuần — 15 phút Pomodoro là đủ giữ mạch!",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "evening",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0464",
+      "text": "Mỗi lần bạn vượt qua cơn lười, rào cản cho lần học sau lại thấp đi một chút.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "nudge",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0465",
+      "text": "Viết ra mục tiêu nhỏ của phiên học trước khi bấm bắt đầu để không bị lan man.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "morning",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0466",
+      "text": "Khi bạn tôn trọng thời gian của mình, kết quả học tập sẽ tôn trọng công sức của bạn.",
+      "author": "Nguyên tắc kỷ luật",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0467",
+      "text": "Sai ở nhà là học phí rẻ nhất; sai trong phòng thi mới là cái giá đắt.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0468",
+      "text": "Không cần giỏi mọi thứ trong một ngày — chỉ cần hiểu thấu một chủ đề trong mỗi buổi ôn.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "morning",
+        "general"
+      ]
+    },
+    {
+      "id": "q0469",
+      "text": "Đừng để lời bào chữa trở thành thói quen dễ nhất của bạn.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "nudge",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0470",
+      "text": "Tập trung giải quyết việc quan trọng trước, việc dễ để sau khi đầu đã hơi mỏi.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "morning",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0471",
+      "text": "Mỗi phút bạn dành để tự kiểm tra kiến thức giúp trí nhớ bền gấp đôi so với đọc lại thụ động.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0472",
+      "text": "Cảm giác tự hào khi hoàn thành trọn lịch một ngày không thể mua được bằng bất kỳ trò giải trí nào.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "id": "q0473",
+      "text": "Giữ chuỗi đều đặn biến việc ôn thi từ áp lực nặng nề thành phản xạ tự nhiên.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0474",
+      "text": "Đừng đợi ai thúc giục — tự mình bật Pomodoro lên và làm chủ 25 phút tới.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "nudge",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0475",
+      "text": "Học kỹ từng khái niệm nền giúp bạn không bị bẫy câu hỏi lý thuyết Đúng/Sai.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0476",
+      "text": "Mỗi bài toán hình giải được là một lần tư duy không gian của bạn sắc bén thêm.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0477",
+      "text": "Ôn thi không phải để đối phó qua môn, mà để rèn bản lĩnh chịu áp lực và tự học suốt đời.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0478",
+      "text": "Khi mệt đầu vì tính toán, đổi sang rà từ vựng hoặc đọc lại dàn ý để giữ nhịp không bị đứt.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "evening",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0479",
+      "text": "Đừng để lịch học chỉ đẹp trên màn hình — hãy biến nó thành chuỗi dấu tick xanh thật sự.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "morning",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0480",
+      "text": "Một bước tiến nhỏ lúc 22:30 vẫn giữ nguyên ngọn lửa cho ngày mai bùng nổ.",
+      "author": "Báo động giữ chuỗi",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0481",
+      "text": "Bí quyết của học sinh điểm cao: không bỏ qua lỗi sai nhỏ và không bỏ trống ngày nào.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0482",
+      "text": "Tự giác một ngày thì dễ, tự giác 30 ngày liên tiếp mới tạo ra đẳng cấp thật sự.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0483",
+      "text": "Ngồi vào bàn ngay bây giờ — phiên bản của bạn trong phòng thi sẽ cảm ơn quyết định này.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "nudge",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0484",
+      "text": "Giữ cho mục tiêu luôn ở trong tầm mắt và điện thoại luôn ở chế độ im lặng khi học.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "nudge",
+        "general"
+      ]
+    },
+    {
+      "id": "q0485",
+      "text": "Càng luyện nhiều đề có bấm giờ, tay bạn càng vững và tâm lý càng lạnh lúc làm bài thật.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "morning",
+        "general"
+      ]
+    },
+    {
+      "id": "q0486",
+      "text": "Hôm nay làm tốt phần việc của hôm nay, bạn sẽ không còn lý do gì để lo âu về ngày mai.",
+      "author": "Nguyên tắc kỷ luật",
+      "tags": [
+        "evening",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0487",
+      "text": "Hãy học cách yêu cảm giác tiến bộ từng chút một mỗi ngày.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0488",
+      "text": "Đừng để một buổi chiều uể oải kéo sập cả tuần lễ cố gắng.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "nudge",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0489",
+      "text": "Bất kỳ lúc nào bạn muốn lướt thêm 5 phút nữa, hãy nhớ 5 phút đó đủ làm xong 3 câu trắc nghiệm.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "nudge",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0490",
+      "text": "Sự tập trung tuyệt đối trong thời gian ngắn tạo ra kỳ tích mà sự mệt mỏi kéo dài không làm được.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "nudge",
+        "general"
+      ]
+    },
+    {
+      "id": "q0491",
+      "text": "Chuỗi ngày học càng dài, bạn càng thấy rõ sức mạnh của kỷ luật tích lũy.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "evening",
+        "general"
+      ]
+    },
+    {
+      "id": "q0492",
+      "text": "Đừng bỏ qua câu lý thuyết ngắn — mỗi câu đều có trọng số điểm ngang nhau trong phần trắc nghiệm.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0493",
+      "text": "Tự viết lại công thức 3 lần bằng tay nhớ lâu hơn nhìn màn hình 30 lần.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "morning",
+        "general"
+      ]
+    },
+    {
+      "id": "q0494",
+      "text": "Khi bạn chủ động kiểm soát ngày học của mình, cảm giác áp lực tự động giảm đi một nửa.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "morning",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0495",
+      "text": "Không có bí mật nào lớn hơn việc làm đúng những điều cơ bản một cách cực kỳ đều đặn.",
+      "author": "Nguyên tắc kỷ luật",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0496",
+      "text": "Mỗi tối trước khi ngủ, nhìn lại 1 điều bạn đã làm tốt hôm nay để nạp năng lượng cho sáng mai.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "evening",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0497",
+      "text": "Thói quen tốt là người bạn đồng hành trung thành nhất qua mọi kỳ thi căng thẳng.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0498",
+      "text": "Đừng chờ đến khi thấy sợ rớt điểm mới học — hãy học vì bạn tôn trọng năng lực của chính mình.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "morning",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0499",
+      "text": "Giải xong 1 bài khó không chỉ cho bạn thêm điểm, mà còn mở rộng giới hạn chịu đựng của não bộ.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0500",
+      "text": "Một buổi sáng tỉnh táo bắt đầu từ việc tối hôm trước bạn chốt bài gọn gàng và ngủ đúng giờ.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "evening",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0501",
+      "text": "Chậm lại 10 giây để đọc kỹ giả thiết giúp bạn tránh mất 10 phút đi nhầm hướng giải.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0502",
+      "text": "Mọi mục tiêu lớn đều được giải quyết bằng cách hạ gục từng ca học nhỏ đúng giờ.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "morning",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0503",
+      "text": "Khi bạn ngừng tìm kiếm cách học nhàn hạ và bắt đầu học thật, mọi thứ đột nhiên dễ hiểu hơn hẳn.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "nudge",
+        "general"
+      ]
+    },
+    {
+      "id": "q0504",
+      "text": "Đừng để chuỗi ngày về 0 chỉ vì bạn ngại mở app thêm 15 phút tối nay.",
+      "author": "Báo động giữ chuỗi",
+      "tags": [
+        "lastcall",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0505",
+      "text": "Kỷ luật là lời cam kết thầm lặng giữa bạn của hôm nay và bạn của ngày nhận bảng điểm.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "evening",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0506",
+      "text": "Mỗi buổi học bạn hoàn thành trong im lặng đang âm thầm xây nên sự tự tin rực rỡ của bạn.",
+      "author": "Nguyên tắc kỷ luật",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0507",
+      "text": "Bắt đầu không bao giờ cần hoàn hảo — chỉ cần đúng giờ và làm hết sức trong khả năng hiện tại.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "morning",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0508",
+      "text": "Rà soát lại công thức đổi đơn vị, điều kiện xác định và dấu nghiệm — bộ ba cứu điểm kinh điển.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0509",
+      "text": "Một ngày có 96 khoảng 15 phút — dành tối thiểu 1 khoảng để bảo vệ chuỗi là chuyện hoàn toàn trong tầm tay.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "evening",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0510",
+      "text": "Giữ lời hứa nhỏ với bản thân mỗi ngày là cách nhanh nhất để xây dựng ý chí thép.",
+      "author": "Nguyên tắc kỷ luật",
+      "tags": [
+        "morning",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0511",
+      "text": "Khi bạn tập trung hết mình vào 1 đề thi thử, 60 phút sẽ trôi qua cực nhanh và cực giá trị.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "nudge",
+        "general"
+      ]
+    },
+    {
+      "id": "q0512",
+      "text": "Đừng để câu nói 'giá như mình ôn sớm hơn' xuất hiện sau khi bước ra khỏi phòng thi.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "nudge",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0513",
+      "text": "Hãy biến việc mở Sổ Tay Ôn Thi mỗi ngày thành phản xạ tự nhiên như đánh răng buổi sáng.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "morning",
+        "general"
+      ]
+    },
+    {
+      "id": "q0514",
+      "text": "Càng gần ngày thi càng cần giữ đầu lạnh: bám sát lịch, ăn ngủ chuẩn, vá đúng lỗi sai.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "morning",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0515",
+      "text": "Bất cứ khi nào bạn định bỏ qua một ca học, hãy nhớ đối thủ của bạn vẫn đang ngồi giải đề.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "nudge",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0516",
+      "text": "Mỗi trang đề được chấm kỹ là một bước nhảy vọt về phản xạ nhận diện bẫy.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0517",
+      "text": "Đừng tìm kiếm động lực bên ngoài khi bạn đã có lịch trình rõ ràng ngay trước mặt.",
+      "author": "Nguyên tắc kỷ luật",
+      "tags": [
+        "morning",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0518",
+      "text": "Hoàn thành 1 việc nhỏ ngay bây giờ tốt hơn nghĩ về 10 việc lớn rồi không làm việc nào.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "nudge",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0519",
+      "text": "Sự tập trung là tài sản quý nhất mùa thi — đừng tiêu xài nó vào những thông báo vô bổ.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "nudge",
+        "general"
+      ]
+    },
+    {
+      "id": "q0520",
+      "text": "Hôm nay bạn rèn kỷ luật cho chính mình, năm sau kỷ luật sẽ đưa bạn đến đúng nơi bạn mơ ước.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "morning",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0521",
+      "text": "Một buổi ôn 15 phút lúc 22:30 không chỉ cứu chuỗi — nó cứu cả tinh thần tự chủ của ngày mai.",
+      "author": "Báo động giữ chuỗi",
+      "tags": [
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0522",
+      "text": "Tự đặt câu hỏi 'tại sao công thức này đúng?' sẽ giúp bạn nhớ nó lâu hơn gấp năm lần.",
+      "author": "Tư duy học sâu",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0523",
+      "text": "Đừng sợ những ngày cảm thấy chậm — miễn là chuỗi ngày của bạn vẫn đang nối dài.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "evening",
+        "general"
+      ]
+    },
+    {
+      "id": "q0524",
+      "text": "Kiểm soát nhịp thở 10 giây trước khi làm đề giúp giảm sai sót tính toán đáng kể.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0525",
+      "text": "Mỗi lỗi sai đã gạch bỏ 'Đã hết sai' trong sổ là một chiến thắng nhỏ cực kỳ thực tế.",
+      "author": "Chiến thuật phòng thi",
+      "tags": [
+        "evening",
+        "general"
+      ]
+    },
+    {
+      "id": "q0526",
+      "text": "Đừng chờ cảm hứng đến gõ cửa — mở sách ra là cách nhanh nhất để mời cảm hứng vào.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "morning",
+        "nudge"
+      ]
+    },
+    {
+      "id": "q0527",
+      "text": "Thói quen tốt giống như một tài khoản tiết kiệm: nạp đều mỗi ngày, đến kỳ thi rút ra dùng cực dư dả.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0528",
+      "text": "Hôm nay bạn thắng được sức ỳ 15 phút đầu, bạn sẽ làm chủ được cả buổi tối.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "nudge",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0529",
+      "text": "Điểm số đẹp không đến từ sự vội vàng phút cuối mà đến từ sự chỉn chu của từng ngày bình thường.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "general",
+        "morning"
+      ]
+    },
+    {
+      "id": "q0530",
+      "text": "Chỉ cần không dừng lại, mọi khoảng cách kiến thức đều có thể thu hẹp từng ngày.",
+      "author": "Nguyên tắc kỷ luật",
+      "tags": [
+        "general",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0531",
+      "text": "Nhớ mục tiêu của hôm nay: hoàn thành đúng lịch, ghi lại lỗi sai, giữ trọn ngọn lửa chuỗi.",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "morning",
+        "evening"
+      ]
+    },
+    {
+      "id": "q0532",
+      "text": "Không ai sinh ra đã giỏi sẵn kỷ luật — đó là kỹ năng bạn đang rèn thành công từng ngày một.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "q0533",
+      "text": "Tạm biệt sự trì hoãn ngay lúc này — mở bài ra và giải quyết gọn gàng ca học trước mắt!",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "nudge",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0534",
+      "text": "Một chút nỗ lực thêm vào mỗi tối tạo ra khoảng cách cực lớn sau một học kỳ.",
+      "author": "Nguyên tắc thói quen",
+      "tags": [
+        "evening",
+        "lastcall"
+      ]
+    },
+    {
+      "id": "q0535",
+      "text": "Còn thời gian là còn cơ hội nâng điểm — đừng phí thêm phút nào nữa!",
+      "author": "Kỷ luật mùa thi",
+      "tags": [
+        "nudge",
+        "lastcall"
+      ]
+    }
+  ]
+}
